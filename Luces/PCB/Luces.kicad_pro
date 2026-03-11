@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "filename": "Luces.kicad_pro",
+    "version": 1
+  },
+  "project": {
+    "settings": {
+      "net_name_separator": "/",
+      "output_name": "Luces"
+    }
+  }
+}
